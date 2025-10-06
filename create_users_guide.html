@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your MiniMatch Users</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+        
+        .section {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 25px 0;
+            border-left: 5px solid #ff6b9d;
+        }
+        
+        .section h2 {
+            color: #ff6b9d;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+        
+        .user-template {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border: 2px dashed #ddd;
+        }
+        
+        .form-group {
+            margin: 15px 0;
+        }
+        
+        label {
+            display: block;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 5px;
+        }
+        
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #ff6b9d;
+        }
+        
+        .button {
+            background: #ff6b9d;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px 10px 10px 0;
+            transition: all 0.3s;
+        }
+        
+        .button:hover {
+            background: #e55a87;
+            transform: translateY(-2px);
+        }
+        
+        .button.secondary {
+            background: #6c757d;
+        }
+        
+        .button.secondary:hover {
+            background: #545b62;
+        }
+        
+        .steps {
+            counter-reset: step-counter;
+        }
+        
+        .step {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            position: relative;
+            counter-increment: step-counter;
+            border-left: 4px solid #28a745;
+        }
+        
+        .step::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: -15px;
+            top: 15px;
+            background: #28a745;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .step h3 {
+            color: #28a745;
+            margin-left: 20px;
+        }
+        
+        .step p {
+            margin: 10px 0 10px 20px;
+            color: #555;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .highlight h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .emoji {
+            font-size: 1.5em;
+            margin: 0 5px;
+        }
+        
+        code {
+            background: #f1f3f4;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #d63384;
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Create Your MiniMatch Users</h1>
+        
+        <div class="highlight">
+            <h3>🎯 Goal: Test Automatic Chat Opening After Match</h3>
+            <p>Create users → Make them like each other → Enjoy instant chat! <span class="emoji">💕</span></p>
+        </div>
+
+        <div class="section">
+            <h2><span class="emoji">📝</span> Option 1: Browser Registration (Easy)</h2>
+            <div class="steps">
+                <div class="step">
+                    <h3>Open Registration Page</h3>
+                    <p>Click the button below to open the registration form in your browser.</p>
+                    <a href="http://localhost:3000/register" target="_blank" class="button">📝 Register New User</a>
+                </div>
+                
+                <div class="step">
+                    <h3>Fill User Information</h3>
+                    <p>Create at least 2 users with different emails. Use the template below for ideas:</p>
+                    
+                    <div class="user-template">
+                        <div class="form-group">
+                            <label>Name Ideas:</label>
+                            <input type="text" placeholder="Your Name, Sarah Johnson, Alex Chen, etc." readonly>
+                        </div>
+                        <div class="form-group">
+                            <label>Email (must be unique):</label>
+                            <input type="text" placeholder="user1@test.com, sarah@test.com, alex@test.com" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label>Password:</label>
+                            <input type="text" placeholder="password123 (or any password you want)" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label>Bio Ideas:</label>
+                            <textarea rows="2" placeholder="Love hiking and photography, Software developer and music lover, Artist and coffee enthusiast" readonly></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Interests (comma-separated):</label>
+                            <input type="text" placeholder="hiking, photography, travel OR coding, music, gaming" readonly>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <h3>Repeat for Second User</h3>
+                    <p>Create another user with different email and information.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="emoji">⚡</span> Option 2: Quick API Creation (Advanced)</h2>
+            <p>Open PowerShell and run these commands to quickly create users:</p>
+            
+            <div class="warning">
+                <strong>Note:</strong> Replace the user information with your own details before running!
+            </div>
+            
+            <div style="background: #2d3748; color: #e2e8f0; padding: 20px; border-radius: 10px; margin: 15px 0; font-family: 'Courier New', monospace;">
+                <div style="color: #68d391;"># Create User 1</div>
+                <div>$headers = @{'Content-Type' = 'application/json'}</div>
+                <div>$user1 = '{"name":"<strong style="color: #fbb6ce;">Your Name</strong>","email":"<strong style="color: #fbb6ce;">you@test.com</strong>","password":"password123","age":25,"bio":"Your bio here","interests":["hobby1","hobby2"]}'</div>
+                <div>curl -Method POST -Headers $headers -Body $user1 "http://localhost:5000/api/auth/register"</div>
+                <br>
+                <div style="color: #68d391;"># Create User 2</div>
+                <div>$user2 = '{"name":"<strong style="color: #fbb6ce;">Friend Name</strong>","email":"<strong style="color: #fbb6ce;">friend@test.com</strong>","password":"password123","age":26,"bio":"Friend bio","interests":["music","travel"]}'</div>
+                <div>curl -Method POST -Headers $headers -Body $user2 "http://localhost:5000/api/auth/register"</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2><span class="emoji">🎯</span> Test the Magic: Automatic Chat Opening</h2>
+            <div class="steps">
+                <div class="step">
+                    <h3>First User Likes</h3>
+                    <p>Login as User 1 → Dashboard → Click <strong>❤️ Like</strong> on User 2</p>
+                    <a href="http://localhost:3000/login" target="_blank" class="button">🔑 Login to Test</a>
+                </div>
+                
+                <div class="step">
+                    <h3>Second User Likes Back</h3>
+                    <p>Logout → Login as User 2 → Dashboard → Click <strong>❤️ Like</strong> on User 1</p>
+                </div>
+                
+                <div class="step">
+                    <h3>Enjoy the Magic! ✨</h3>
+                    <p><strong>Match notification appears</strong> → <strong>Auto-redirects to chat</strong> → <strong>Start messaging immediately!</strong></p>
+                    <p><em>No more "Select a match to start chatting" message!</em></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="highlight">
+            <h3><span class="emoji">🎉</span> Success!</h3>
+            <p>You've solved the auto-chat problem! Users now get instant access to chat when they match.</p>
+            <a href="http://localhost:3000" target="_blank" class="button">🚀 Start Testing Your App</a>
+            <a href="file:///C:/Projects/MiniMatch/MiniMatch/YOUR_CUSTOM_GUIDE.md" target="_blank" class="button secondary">📖 View Full Guide</a>
+        </div>
+    </div>
+</body>
+</html>
